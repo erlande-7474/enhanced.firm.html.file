@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enhanced Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    header, main, footer {
+      margin-bottom: 20px;
+    }
+    form {
+      background-color: #f9f9f9;
+      padding: 20px;
+      border-radius: 5px;
+      max-width: 600px;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, select, textarea, button {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+    th, td {
+      padding: 8px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Enhanced HTML5 Form Example</h1>
+    <p>This page demonstrates a complete HTML5 form with lists, tables, and media.</p>
+  </header>
+
+  <main>
+    <!-- Ordered and Unordered Lists -->
+    <section>
+      <h2>Form Features</h2>
+      <ul>
+        <li>HTML5 form with validation</li>
+        <li>Use of semantic elements</li>
+        <li>Media integration</li>
+      </ul>
+
+      <ol>
+        <li>Fill out all required fields</li>
+        <li>Click Submit to send data</li>
+        <li>Ensure all validations are correct</li>
+      </ol>
+    </section>
+
+    <!-- Table -->
+    <section>
+      <h2>Sample Pricing Table</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Plan</th>
+            <th>Price</th>
+            <th>Features</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Basic</td>
+            <td>$10</td>
+            <td>Email Support</td>
+          </tr>
+          <tr>
+            <td>Pro</td>
+            <td>$20</td>
+            <td>Priority Support</td>
+          </tr>
+          <tr>
+            <td>Premium</td>
+            <td>$30</td>
+            <td>All Features</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Media -->
+    <section>
+      <h2>Media Example</h2>
+      <img src="https://via.placeholder.com/400x200" alt="Sample Image">
+      <audio controls>
+        <source src="sample-audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+
+    <!-- Form -->
+    <section>
+      <h2>Registration Form</h2>
+      <form action="#" method="post" autocomplete="on">
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Enter a strong password" required minlength="6">
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required>
+
+        <label for="gender">Gender:</label>
+        <select id="gender" name="gender" required>
+          <option value="">--Select--</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+          <option value="other">Other</option>
+        </select>
+
+        <label>Preferred Contact Method:</label>
+        <input type="radio" id="emailContact" name="contact" value="email" required>
+        <label for="emailContact">Email</label>
+        <input type="radio" id="phoneContact" name="contact" value="phone">
+        <label for="phoneContact">Phone</label>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="+1234567890" pattern="[+]{1}[0-9]{10,15}" required>
+
+        <label for="bio">Short Bio:</label>
+        <textarea id="bio" name="bio" rows="4" placeholder="Tell us about yourself"></textarea>
+
+        <label for="readonlyField">Read-Only Example:</label>
+        <input type="text" id="readonlyField" value="This field is readonly" readonly>
+
+        <label>
+          <input type="checkbox" name="agree" required> I agree to the Terms and Conditions
+        </label>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Enhanced Form Project</p>
+  </footer>
+
+</body>
+</html>
